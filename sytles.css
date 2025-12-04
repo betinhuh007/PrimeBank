@@ -1,0 +1,195 @@
+/* 
+   PALETA PRIMEBANK 50+ — Azul & Dourado 
+*/
+:root {
+  --azul-profundo: #0a1733;
+  --azul-medio: #1c3c72;
+  --azul-claro: #4a90e2;
+  --dourado: #d4af37;
+  --dourado-soft: #e4c766;
+  --texto-base: #1f2933;
+  --bg-claro: #f5f7fa;
+}
+
+/* 
+    FUNDO — Azul + Dourado 
+*/
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--texto-base);
+
+  background:
+    linear-gradient(
+      120deg,
+      rgba(10, 23, 51, 0.95) 0%,
+      rgba(28, 60, 114, 0.92) 45%,
+      rgba(212, 175, 55, 0.22) 100%
+    ),
+    url("https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1920&q=80");
+
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  backdrop-filter: blur(2px);
+}
+
+/* Só para garantir que o conteúdo não fica colando no topo */
+.bg-page {
+  background: transparent !important;
+}
+
+/*
+    NAVBAR — Azul profundo + dourado premium
+*/
+.primebank-header {
+  padding: 0.85rem 0;
+  background: linear-gradient(90deg, var(--azul-profundo), var(--azul-medio));
+  color: white;
+  border-bottom: 3px solid var(--dourado);
+  backdrop-filter: blur(4px);
+}
+
+.logo-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 2px solid var(--dourado);
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--dourado);
+}
+
+.brand-title {
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  color: var(--dourado-soft);
+}
+
+.brand-subtitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 0.82rem;
+}
+
+/* 
+    HERO SECTION — Tipografia e detalhes
+*/
+.hero-title {
+  color: var(--dourado-soft);
+  text-shadow: 0 0 8px rgba(212, 175, 55, 0.5);
+}
+
+.hero-text {
+  color: #f0f4fa;
+  max-width: 34rem;
+}
+
+.hero-list li span {
+  color: #f0f4fa;
+}
+
+.hero-list i {
+  color: var(--dourado);
+}
+
+.badge-hero {
+  background: rgba(212, 175, 55, 0.15) !important;
+  border: 1px solid var(--dourado);
+  color: var(--dourado);
+}
+
+/* 
+    CARD DE LOGIN — Bordas douradas 
+*/
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(14px);
+  border-radius: 1.7rem;
+  padding: 1rem;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.25),
+    0 0 18px rgba(212, 175, 55, 0.35);
+}
+
+.login-card h2 {
+  color: var(--dourado);
+  text-shadow: 0 0 6px rgba(212, 175, 55, 0.3);
+}
+
+.login-card .form-label {
+  font-weight: 600;
+  color: white;
+}
+
+.login-card .form-control {
+  border-radius: 1rem;
+  background: rgba(10, 23, 51, 0.42);
+  color: white;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+.login-card .form-control::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.login-card .form-control:focus {
+  border-color: var(--dourado);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.55);
+}
+
+/* 
+    BOTÕES — Azul + dourado
+     */
+.btn-primary {
+  background: linear-gradient(135deg, var(--dourado), var(--azul-medio));
+  border-color: var(--dourado);
+  font-weight: 700;
+  color: #0a0a0a;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--dourado-soft), var(--azul-medio));
+  border-color: var(--dourado-soft);
+  color: #000;
+}
+
+.btn-outline-secondary,
+.btn-outline-primary {
+  border-radius: 999px;
+}
+
+/* Botão transparente do login
+ */
+.btn-outline-secondary {
+  border-color: var(--dourado);
+  color: var(--dourado);
+}
+
+.btn-outline-secondary:hover {
+  background: rgba(212, 175, 55, 0.1);
+  color: white;
+}
+
+/* 
+    RODAPÉ — Dourado discreto
+*/
+.footer-text {
+  background-color: rgba(0, 0, 0, 0.25);
+  color: rgba(255, 255, 255, 0.85);
+  border-top: 1px solid rgba(212, 175, 55, 0.4);
+}
+
+/* 
+    RESPONSIVO
+*/
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+}
